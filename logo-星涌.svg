@@ -1,0 +1,35 @@
+<svg width="320" height="320" viewBox="0 0 320 320" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="320" height="320" rx="88" fill="#F7FBFF"/>
+  <rect x="18" y="18" width="284" height="284" rx="72" stroke="url(#frame)" stroke-opacity="0.18" stroke-width="2"/>
+  <circle cx="160" cy="160" r="28" fill="url(#core)"/>
+  <path d="M160 72C195.346 72 224 100.654 224 136C224 171.346 195.346 200 160 200" stroke="url(#orbit1)" stroke-width="14" stroke-linecap="round"/>
+  <path d="M96 184C96 148.654 124.654 120 160 120C195.346 120 224 148.654 224 184" stroke="url(#orbit2)" stroke-width="14" stroke-linecap="round"/>
+  <path d="M104 106C121.333 88.6667 140 80 160 80C180 80 198.667 88.6667 216 106" stroke="url(#orbit3)" stroke-width="10" stroke-linecap="round"/>
+  <circle cx="224" cy="136" r="12" fill="#4A78FF"/>
+  <circle cx="224" cy="184" r="12" fill="#40E1BA"/>
+  <circle cx="104" cy="106" r="9" fill="#7C73FF"/>
+  <circle cx="216" cy="106" r="9" fill="#40E1BA"/>
+  <path d="M160 132L172.944 154.5L160 177L147.056 154.5L160 132Z" fill="#FFFFFF"/>
+  <defs>
+    <linearGradient id="frame" x1="44" y1="24" x2="280" y2="296" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#4A78FF"/>
+      <stop offset="1" stop-color="#40E1BA"/>
+    </linearGradient>
+    <radialGradient id="core" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(160 160) rotate(90) scale(28)">
+      <stop stop-color="#7C73FF"/>
+      <stop offset="1" stop-color="#4A78FF"/>
+    </radialGradient>
+    <linearGradient id="orbit1" x1="160" y1="72" x2="224" y2="200" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#7C73FF"/>
+      <stop offset="1" stop-color="#4A78FF"/>
+    </linearGradient>
+    <linearGradient id="orbit2" x1="96" y1="120" x2="224" y2="184" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#40E1BA"/>
+      <stop offset="1" stop-color="#4A78FF"/>
+    </linearGradient>
+    <linearGradient id="orbit3" x1="104" y1="106" x2="216" y2="106" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#40E1BA"/>
+      <stop offset="1" stop-color="#7C73FF"/>
+    </linearGradient>
+  </defs>
+</svg>
